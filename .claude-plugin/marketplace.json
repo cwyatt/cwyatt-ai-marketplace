@@ -1,0 +1,21 @@
+{
+  "name": "cwyatt-ai-marketplace",
+  "owner": {
+    "name": "Colin Wyatt"
+  },
+  "metadata": {
+    "description": "Colin's personal Claude skills and plugins"
+  },
+  "plugins": [
+    {
+      "name": "guitar",
+      "source": "./plugins/guitar",
+      "description": "Guitar teacher: lessons, songwriting, fretboard drills, backing tracks, and take analysis"
+    },
+    {
+      "name": "sessions",
+      "source": "./plugins/sessions",
+      "description": "Resume and end work sessions using saved notes, plus a SessionStart hook that loads the notes index"
+    }
+  ]
+}
